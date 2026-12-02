@@ -170,3 +170,4 @@ class ScriptStore:
             cand = f"{name} ({i})"
             i += 1
         return cand
+
